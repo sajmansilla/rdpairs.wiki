@@ -1,0 +1,1 @@
+**rdpairs** es el sistema de sorteo de pares de trabajo para el desarrollo del equipo Romeo Delta.
